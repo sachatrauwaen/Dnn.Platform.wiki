@@ -1,5 +1,3 @@
-# Get Started
-
 Clone this repository on your local machine and folow the steps descriped here 👍 
 
 https://github.com/dnnsoftware/Dnn.Platform/blob/develop/.github/BUILD.md
