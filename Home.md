@@ -6,4 +6,4 @@ This project is a playground to see if, by introducing a secondary DNN MVC / Raz
 
 A step to reduce DNN's dependency on WebForms.
 
-[Get started](../Get-Started)
+[Get started](../wiki/Get-Started)
