@@ -1,10 +1,12 @@
+# How start playing
+
 Clone this repository on your local machine and folow the steps descriped here 👍 
 
 https://github.com/dnnsoftware/Dnn.Platform/blob/develop/.github/BUILD.md
 
 Focus on 2. Build to create a local DNN development website
 
-### How to run a page in the MVC pipeline
+# How to run a page in the MVC pipeline
 
 * make a page with an url ending with 'mvc'
 * or add querystring to url 'mvc=yes'
