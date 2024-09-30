@@ -7,3 +7,5 @@ This project is a playground to see if, by introducing a secondary DNN MVC / Raz
 A step to reduce DNN's dependency on WebForms.
 
 [Get started](../wiki/Get-Started)
+
+[Skins infrastructure](../wiki/Skins)
