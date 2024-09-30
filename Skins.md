@@ -12,6 +12,21 @@ Each existing WebForms skin file (.ascx) need to be converted to a razor file in
 
 [Example skins](https://github.com/sachatrauwaen/Dnn.Platform/tree/MVC-PAGE/DNN%20Platform/Skins/Xcillion/Skin/Views)
 
+How to convert a pane.
+
+`<div id="HeaderPane" class="col-md-12 headerPane" runat="server"></div> `
+
+`<div id="HeaderPane" class="col-md-12 headerPane">@Html.Pane("headerpane")</div>`
+
+How to convert a skinobject :
+
+`<dnn:BREADCRUMB ID="dnnBreadcrumb" runat="server" CssClass="breadcrumbLink" RootLevel="0" Separator="&lt;img src=&quot;/Portals/_default/Skins/Xcillion/Images/breadcrumb-arrow.png&quot; alt=&quot;breadcrumb separator&quot;&gt;" HideWithNoBreadCrumb="true" />`
+
+`  @Html.BreadCrumb(cssClass: "breadcrumbLink",
+                                    rootLevel: 0,
+                                    separator: "<img src=\"/Portals/_default/Skins/Xcillion/Images/breadcrumb-arrow.png\" alt=\"breadcrumb separator\" />",
+                                    hideWithNoBreadCrumb: true)`
+
 And the same for the containers.
 
 [Example containers](https://github.com/sachatrauwaen/Dnn.Platform/tree/MVC-PAGE/DNN%20Platform/Skins/Xcillion/Container/Views)
