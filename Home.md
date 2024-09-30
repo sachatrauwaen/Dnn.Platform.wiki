@@ -9,3 +9,5 @@ A step to reduce DNN's dependency on WebForms.
 [Get started](../wiki/Get-Started)
 
 [Skins infrastructure](../wiki/Skins)
+
+[Modules infrastructure](../wiki/Modules)
