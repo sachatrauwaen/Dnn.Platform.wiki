@@ -16,6 +16,10 @@ The controller action is executed as a Child Action (from a Html.Action helper w
 
 2) [optional] a class equal to Control source filename + 'Control' in the same name space and assemble as the business controller.
 
+The pushase of this class is implementing optionally control interfaces like IActionable
+
 3) For implementing forms you can use MVC post actions on the controller witch are called as ajax calls.
 
 The easy way to do it is by using the jquery forms plugin. [jquery forms plugin](https://github.com/jquery-form/form)
+
+[Module example](https://github.com/sachatrauwaen/Dnn.Platform/tree/MVC-PAGE/DNN%20Platform/Modules/HTML)
