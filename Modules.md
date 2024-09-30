@@ -9,5 +9,13 @@ Actually to add MVC support to a existing WebForms module module a Mvc Controlle
 The razor files need to be created inside a Views subfolder of the module.
 
 Each module control need : 
+
 1) controller with name equal to Module FolderName and action equal to Control source filename.
+
+The controller action is executed as a Child Action (from a Html.Action helper with MonduleInfo as parameter)
+
 2) [optional] a class equal to Control source filename + 'Control' in the same name space and assemble as the business controller.
+
+3) For implementing forms you can use MVC post actions on the controller witch are called as ajax calls.
+
+The easy way to do it is by using the jquery forms plugin. [jquery forms plugin](https://github.com/jquery-form/form)
