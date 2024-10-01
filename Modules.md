@@ -14,7 +14,7 @@ Each module control need :
 
 The controller action is executed as a Child Action (from a Html.Action helper with MonduleInfo as parameter)
 
-2) [optional] a class equal to Control source filename + 'Control' in the same name space and assemble as the business controller.
+2) [optional] a class equal to Control source filename + 'Control' in the same namespace and assembly as the business controller class.
 
 The pushase of this class is implementing optionally control interfaces like IActionable
 
