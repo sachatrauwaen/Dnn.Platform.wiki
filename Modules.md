@@ -10,7 +10,7 @@ The razor files need to be created inside a Views subfolder of the module.
 
 Each module control need : 
 
-1) a controller with name equal to the ControlSrc without 'DesktopModules' at the beginning, 'View in place of '.acsx' and action equal to 'Invoke'.
+1) a controller with name equal to the ControlSrc without 'DesktopModules' at the beginning, 'View' in place of '.acsx', removing '/' and action equal to 'Invoke'.
 
 The controller action is executed as a Child Action (from a Html.Action helper with MonduleInfo as parameter)
 
