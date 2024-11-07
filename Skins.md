@@ -2,7 +2,7 @@ The idea is to migrate step by step to MVC.
 
 So in the the first step some part will run in MVC and other parts in WebForms.
 
-So to have a working site we need actually to have a MVC ans a WebForms Skin.
+So to have a working site we need actually to have a MVC and a WebForms Skin.
 
 Actually a MVC skin is created inside a existing WebForms skin.
 
