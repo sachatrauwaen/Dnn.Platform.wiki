@@ -2,7 +2,7 @@ The idea is to migrate step by step to MVC.
 
 So in the the first step some part will run in MVC and other parts in WebForms.
 
-To have a working site we need actually to have all modules supporting MVC ans WebForms.
+To have a working site we need actually to have all modules supporting MVC and WebForms.
 
 Actually to add MVC support to a existing WebForms module we need to add a Mvc Controller and Razor files (.cshtml).
 
