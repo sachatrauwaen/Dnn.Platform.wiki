@@ -10,7 +10,7 @@ The razor files need to be created inside a Views subfolder of the module.
 
 Each module control need : 
 
-1) a controller with name equal to the ControlSrc without 'DesktopModules' at the beginning, 'View' in place of '.acsx', removing '/' folder separator if exist and action equal to 'Invoke'. Or allternativelly you can only create a partial razor file in the 'Partials' subfolder of the module with name equal to the ControlSrc and replacing '.acsx' by '.cshtml'.
+*1) a controller* with name equal to the ControlSrc without 'DesktopModules' at the beginning, 'View' in place of '.acsx', removing '/' folder separator if exist and action equal to 'Invoke'. Or allternativelly you can only create a partial razor file in the 'Partials' subfolder of the module with name equal to the ControlSrc and replacing '.acsx' by '.cshtml'.
 
 Remark : You need also to put a web.config in the Views and Partials folder.
 [web.config example](https://github.com/sachatrauwaen/Dnn.Platform/blob/MVC-PAGE/DNN%20Platform/Modules/HTML/Views/web.config)
