@@ -13,4 +13,6 @@ Add a tag called "mvc" in the Tags section of the page settings (this is tempora
 
 ~~Actually, url with 'ctl' querystring or 'ctl' in a url segment are running in MVC pipeline~~
 
-Actually only the Html and an MVC version of the Open Content module are supported.
+At this time only the Html and an MVC version of the Open Content module are supported (the first is part of DNN, the latter you need to build yourself: 
+https://github.com/sachatrauwaen/Satrabel.OpenContent.Mvc
+).
