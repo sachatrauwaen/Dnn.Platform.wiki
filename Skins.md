@@ -36,5 +36,5 @@ And the same for the containers.
 Additional requirements:
 * add a web.config file to the views folder like in the example skin
 * add a web.config file to the views folder like in the example container
-* add a SkinPopup.cshtml to your views folder to allow editing in popups (required for the HtmlText module and possibly other MVC modules)
+* add a SkinPopup.cshtml to your skin views folder to allow editing in popups (required for the HtmlText module and possibly other MVC modules)
 * make sure your DDR menu definition is of type text (XML is currently not supported) 
