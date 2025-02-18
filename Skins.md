@@ -6,7 +6,7 @@ So to have a working site we need actually to have a MVC and a WebForms Skin.
 
 Actually a MVC skin is created inside a existing WebForms skin.
 
-It consist of creating razor (.cshtml) files inside a Views subfolder of the skin.
+It consist of creating razor (.cshtml) files inside a "Views" subfolder of the skin.
 
 Each existing WebForms skin file (.ascx) need to be converted to a razor file in the Views subfolder.
 
@@ -17,6 +17,7 @@ How to convert a pane.
 `<div id="HeaderPane" class="col-md-12 headerPane" runat="server"></div> `
 
 `<div id="HeaderPane" class="col-md-12 headerPane">@Html.Pane("headerpane")</div>`
+Make sure the panename is in lowercase.
 
 How to convert a skinobject :
 
