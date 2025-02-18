@@ -17,6 +17,7 @@ How to convert a pane.
 `<div id="HeaderPane" class="col-md-12 headerPane" runat="server"></div> `
 
 `<div id="HeaderPane" class="col-md-12 headerPane">@Html.Pane("headerpane")</div>`
+
 Make sure the panename is in lowercase.
 
 How to convert a skinobject :
@@ -31,3 +32,9 @@ How to convert a skinobject :
 And the same for the containers.
 
 [Example containers](https://github.com/sachatrauwaen/Dnn.Platform/tree/MVC-PAGE/DNN%20Platform/Skins/Xcillion/Container/Views)
+
+Additional requirements:
+* add a web.config file to the views folder like in the example skin
+* add a web.config file to the views folder like in the example container
+* add a SkinPopup.cshtml to your views folder to allow editing in popups (required for the HtmlText module and possibly other MVC modules)
+* make sure your DDR menu definition is of type text (XML is currently not supported) 
